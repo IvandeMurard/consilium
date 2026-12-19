@@ -7,7 +7,9 @@
   <img src="https://img.shields.io/badge/Demo-French-2563eb?style=flat" alt="Demo in French" />
 </p>
 
-<p align="center"><strong>Consilium helps a hotel director compare options, explain a choice and decide when to revisit it.</strong></p>
+<p align="center"><strong>Consilium helps hotel managers prioritize renovations and service improvements within their budget and operational constraints.</strong></p>
+
+<p align="center">It brings public guest reviews together with internal maintenance tickets and staff reports so managers can weigh guest impact against cost, room availability and staffing needs.</p>
 
 <p align="center">
   <a href="https://maison-lumen-arbitrages.wiseball2048.chatgpt.site/"><strong>Explore Maison Lumen ↗</strong></a> ·
